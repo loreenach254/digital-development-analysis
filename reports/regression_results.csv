@@ -1,0 +1,4 @@
+model,r_squared,predictor,coefficient,p_value
+GDP predicting internet users,0.3515158327537008,gdp_per_capita,0.0007710490971809574,0.0
+Mobile subscriptions predicting internet users,0.5625968038365856,mobile_subscriptions,0.46663285077922184,0.0
+GDP and mobile subscriptions predicting internet users,0.6770096053363805,multiple predictors,,0.0
