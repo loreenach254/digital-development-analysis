@@ -1,5 +1,9 @@
 # Digital Development Analysis: GDP, Mobile Connectivity and Internet Adoption
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Data Source](https://img.shields.io/badge/Data-World%20Bank-green)
+![Analysis](https://img.shields.io/badge/Method-Regression-orange)
+
 ## Overview
 
 Digital access has expanded rapidly over the last two decades. This project explores how economic development and mobile connectivity relate to internet adoption across countries between 2000 and 2024.
@@ -172,6 +176,23 @@ The project includes:
 - Mobile Connectivity vs Internet Usage
 - Actual vs Predicted Internet Usage from the regression model
 
+
+## Key Visualisations
+
+### GDP and Internet Usage
+
+![GDP vs Internet Usage](reports/gdp_internet_relationship.png)
+
+
+### Mobile Connectivity and Internet Usage
+
+![Mobile vs Internet Usage](reports/mobile_internet_relationship.png)
+
+
+### Model Performance
+
+![Actual vs Predicted](reports/model_predictions.png)
+
 ---
 
 # Limitations
@@ -219,3 +240,9 @@ Methods:
 
 ---
 
+## Running the Project
+
+Clone the repository:
+
+```bash
+git clone https://github.com/loreenach254/digital-development-analysis.git
